@@ -1,0 +1,11 @@
+{
+  "name": "clean-session",
+  "owner": { "name": "clean-session" },
+  "plugins": [
+    {
+      "name": "clean-session",
+      "source": "./",
+      "description": "Clean up worktrees, branches, screenshots and scratchpads once a PR is merged and its issue closed."
+    }
+  ]
+}

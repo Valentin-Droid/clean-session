@@ -1,0 +1,6 @@
+{
+  "name": "clean-session",
+  "version": "0.1.0",
+  "description": "Clean up worktrees, branches, screenshots and scratchpads once a PR is merged and its issue closed.",
+  "license": "MIT"
+}
